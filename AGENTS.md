@@ -1,6 +1,6 @@
 # AGENTS.md — run Return Post in three minutes
 
-This repository is a submossion for Stellar Hacks: Full Orbit. Judges are
+This repository is a submission for Stellar Hacks: Full Orbit. Judges are
 expected to clone it and run it; nothing here needs an account, a key, or a paid
 service except a Stellar **testnet** account you can create for free.
 
@@ -17,7 +17,7 @@ pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-20 tests, no network, ~0.01s. They cover ithe deadline arithmetic, the two-claimant
+20 tests, no network, ~0.01s. They cover the deadline arithmetic, the two-claimant
 condition, the roster checks, idempotency, and the reconciliation states.
 
 ## 3. Reproduce it on testnet (about 3 minutes)
@@ -27,9 +27,9 @@ python -m scripts.live_demo
 ```
 
 The script creates a payer and four recipients, funds them from friendbot, pays
-out `data/roster_demo.csv`, has two people collect, waits out one short deadline,
-shows two claims being refused (`op_cannot_claim`), takes that money back, and
-writes:
+out `data/roster_demo.csv` (written by the script itself), has two people collect,
+waits out one short deadline, shows two claims being refused
+(`op_cannot_claim`), takes that money back, and writes:
 
 * `evidence/onchain.json` — every transaction hash, balance id and refusal
 * `web/dashboard.html` — the one-page report
@@ -38,8 +38,8 @@ writes:
 
 ```bash
 export RETURNPOST_PAYER_SECRET=S...           # a funded testnet account
-python -m returnpost.cli roster-check data/roster_demo.csv
-python -m returnpost.cli disburse data/roster_demo.csv
+python -m returnpost.cli roster-check data/roster_example.csv
+python -m returnpost.cli disburse data/roster_example.csv
 python -m returnpost.cli reconcile --json evidence/reconcile.json
 python -m returnpost.cli dashboard
 ```

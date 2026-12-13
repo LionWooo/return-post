@@ -52,14 +52,14 @@ Python 3.11+ and network access to Stellar testnet.
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 
-# 1. a roster: ref,label,account,amount,claim_by,note  (see data/roster_demo.csv)
-python -m returnpost.cli roster-check data/roster_demo.csv
+# 1. a roster: ref,label,account,amount,claim_by,note  (see data/roster_example.csv)
+python -m returnpost.cli roster-check data/roster_example.csv
 
 # 2. a payer account on testnet and its secret in the environment
 export RETURNPOST_PAYER_SECRET=S...     # fund the public key with friendbot first
 
 # 3. pay out (safe to rerun: rows already sent are skipped)
-python -m returnpost.cli disburse data/roster_demo.csv
+python -m returnpost.cli disburse data/roster_example.csv
 python -m returnpost.cli reconcile --json evidence/reconcile.json
 python -m returnpost.cli dashboard
 ```
@@ -132,7 +132,7 @@ Rerunning the same roster sent nothing: `skip 4 row(s) already sent — reruns n
 returnpost/    roster checks · conditions · disbursement · claim/return · reconcile · report
 tests/         20 unit tests, no network
 scripts/       live_demo.py — the end-to-end run on testnet
-data/          roster_demo.csv (synthetic, testnet keys only)
+data/          roster_example.csv (synthetic rows, testnet keys only)
 docs/          SUBMISSION.md · RULES-MAP.md · DEMO.md
 evidence/      onchain.json — the run quoted above
 web/           dashboard.html — generated report
