@@ -1,0 +1,74 @@
+{
+  "network": "testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "explorer": "https://stellar.expert/explorer/testnet",
+  "generated_at": "2026-12-13T23:48:14+00:00",
+  "payer": "GB3FYUSK3XP77B7MFHU5BWZW6H75SGAA2LDSGMCHCUYSXYGBQY36GLW7",
+  "roster_digest": "9a6cee29a223",
+  "rows": [
+    {
+      "ref": "RP-001",
+      "account": "GDXBNW4TAUPAM5JEWQV5DWX23QFFVAYFAERHMKXMUVNGRIJ7K3BQLM5A",
+      "amount": "45.2500000",
+      "claim_by_kst": "2026-12-21T08:46:00+09:00",
+      "balance_id": "00000000b07d83300e22f42e2f4eef7b39d4608077119e9da040277635d0eb9d0ba83ed4",
+      "create_tx": "2fa233005e547063ee93f3e53f93e0d4a0ea2bda0669273a776cd6aeae02fb1b",
+      "claim_tx": "f508a3d8b1ad5f1b493aa0144b33f40ad68a749371f0c2b52fdc8bf0f8c5a5f5",
+      "return_tx": null,
+      "final_status": "collected"
+    },
+    {
+      "ref": "RP-002",
+      "account": "GAKRY3ERLJ5ZSSHNHMSCELQCYTMFW2EIKXWPOZBQHIIMK2WPH32VB62N",
+      "amount": "18.0000000",
+      "claim_by_kst": "2026-12-21T08:46:00+09:00",
+      "balance_id": "000000009ee6088ff3c6cb55e51b35f37268c646c7e425a986eddb59bc4509a1356dd451",
+      "create_tx": "d4ad8db667130081337151d3c990c16f45d32884b39f5cf83cfc98c71702304b",
+      "claim_tx": "4e40b77b396623416d9f7d838d49581cb0e240355db08aee9a77bc427139d850",
+      "return_tx": null,
+      "final_status": "collected"
+    },
+    {
+      "ref": "RP-003",
+      "account": "GB2BEC4KVGGWSNAOLHT7DGLLYFUVQD57C227CJZVTAJE6T3DYL57W5HW",
+      "amount": "62.4000000",
+      "claim_by_kst": "2026-12-14T08:48:00+09:00",
+      "balance_id": "00000000066bc78065fce1cb4229409b84ed49276a98a2aadad5df7c7539a74ae5adc958",
+      "create_tx": "72001453b2ca4833051b9ddc4c6ee9e60be6a9f837d0fbfcd9fc74fd98289f52",
+      "claim_tx": null,
+      "return_tx": "789d0acd361d0781a8c76218bda624de552b4862d31f4b9c9dab436f5ea862c5",
+      "final_status": "returned"
+    },
+    {
+      "ref": "RP-004",
+      "account": "GAEOQCK3OO7CYREY5NTGSJXTZCUW6W5M26KZ4DC57MYKHZ4Q7FBA5BC7",
+      "amount": "9.9900000",
+      "claim_by_kst": "2026-12-21T08:46:00+09:00",
+      "balance_id": "00000000c944bcfb460df90c87944149946045c0943b5d63b8d17bd2929c732cdce7d0a9",
+      "create_tx": "d2b6a97130e5869fcc7a5edaa89d7836764ad167e94379dd19ef2dd98cc2f42f",
+      "claim_tx": null,
+      "return_tx": null,
+      "final_status": "open"
+    }
+  ],
+  "refusals": [
+    {
+      "case": "stranger claims RP-001",
+      "refused": true,
+      "result_codes": "tx_failed: op_cannot_claim"
+    },
+    {
+      "case": "recipient claims RP-003 after its deadline",
+      "refused": true,
+      "result_codes": "tx_failed: op_cannot_claim"
+    }
+  ],
+  "summary": {
+    "open": 1,
+    "expired": 0,
+    "collected": 2,
+    "returned": 1,
+    "unsettled": 0,
+    "missing": 0
+  }
+}

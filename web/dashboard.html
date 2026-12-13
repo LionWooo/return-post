@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return Post — 지급·반환 대장</title><style>
+:root{--ink:#17202a;--muted:#5d6d7e;--line:#dfe6ec;--bg:#f6f8fa;
+--open:#1d6fb8;--open-bg:#e8f2fb;--expired:#a8560a;--expired-bg:#fdf0e2;
+--collected:#12715b;--collected-bg:#e4f6f0;--returned:#6b3fa0;--returned-bg:#f0eafa;
+--unsettled:#8a6d00;--unsettled-bg:#fbf5d9;--missing:#6b7a86;--missing-bg:#eef1f4}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 20px 64px;background:var(--bg);color:var(--ink);
+font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card .n{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.card .l{font-size:12px;color:var(--muted)}
+.card .n.open{color:var(--open)}.card .n.expired{color:var(--expired)}
+.card .n.collected{color:var(--collected)}.card .n.returned{color:var(--returned)}
+.card .n.unsettled{color:var(--unsettled)}.card .n.missing{color:var(--missing)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13.5px}
+th{background:#fbfcfd;font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+td.amt{text-align:right;font-variant-numeric:tabular-nums}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.pill.open{color:var(--open);background:var(--open-bg)}
+.pill.expired{color:var(--expired);background:var(--expired-bg)}
+.pill.collected{color:var(--collected);background:var(--collected-bg)}
+.pill.returned{color:var(--returned);background:var(--returned-bg)}
+.pill.unsettled{color:var(--unsettled);background:var(--unsettled-bg)}
+.pill.missing{color:var(--missing);background:var(--missing-bg)}
+a{color:#1b5e9c}
+.note{font-size:12px;color:var(--muted);margin-top:6px}
+.foot{margin-top:22px;font-size:12.5px;color:var(--muted)}
+.foot code{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+</style></head>
+<body><div class="wrap">
+<h1>Return Post — 지급·반환 대장</h1>
+<div class="sub">testnet · 지급 계정
+<span class="mono">GB3FYU…GLW7</span> ·
+2026-12-13 23:48 UTC 기준 · 명단 합계 135.64 · 확정 125.65</div>
+<div class="cards"><div class="card"><div class="n open">1</div><div class="l">받을 수 있음 (기한 전)</div></div><div class="card"><div class="n expired">0</div><div class="l">기한 지남 · 회수 가능</div></div><div class="card"><div class="n collected">2</div><div class="l">수령 완료</div></div><div class="card"><div class="n returned">1</div><div class="l">반환 완료</div></div><div class="card"><div class="n unsettled">0</div><div class="l">확인 안 됨</div></div><div class="card"><div class="n missing">0</div><div class="l">지급 전</div></div></div>
+<table><thead><tr>
+<th>접수번호</th><th>대상</th><th>금액</th><th>수령 기한</th><th>상태</th><th>지급</th><th>정산</th><th>잔액</th>
+</tr></thead><tbody><tr><td class="mono">RP-004</td><td>긴급 생계비 D<div class="note mono">GAEOQC…5BC7</div></td><td class="amt">9.99</td><td class="mono">2026-12-21 08:46</td><td><span class="pill open">받을 수 있음 (기한 전)</span></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/d2b6a97130e5869fcc7a5edaa89d7836764ad167e94379dd19ef2dd98cc2f42f">지급</a></td><td><span class="note">—</span></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/claimable_balance/00000000c944bcfb460df90c87944149946045c0943b5d63b8d17bd2929c732cdce7d0a9">잔액</a></td></tr><tr><td class="mono">RP-001</td><td>생활안정 지원 A<div class="note mono">GDXBNW…LM5A</div></td><td class="amt">45.25</td><td class="mono">2026-12-21 08:46</td><td><span class="pill collected">수령 완료</span></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/2fa233005e547063ee93f3e53f93e0d4a0ea2bda0669273a776cd6aeae02fb1b">지급</a></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/f508a3d8b1ad5f1b493aa0144b33f40ad68a749371f0c2b52fdc8bf0f8c5a5f5">수령</a></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/claimable_balance/00000000b07d83300e22f42e2f4eef7b39d4608077119e9da040277635d0eb9d0ba83ed4">잔액</a></td></tr><tr><td class="mono">RP-002</td><td>생활안정 지원 B<div class="note mono">GAKRY3…B62N</div></td><td class="amt">18.00</td><td class="mono">2026-12-21 08:46</td><td><span class="pill collected">수령 완료</span></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/d4ad8db667130081337151d3c990c16f45d32884b39f5cf83cfc98c71702304b">지급</a></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/4e40b77b396623416d9f7d838d49581cb0e240355db08aee9a77bc427139d850">수령</a></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/claimable_balance/000000009ee6088ff3c6cb55e51b35f37268c646c7e425a986eddb59bc4509a1356dd451">잔액</a></td></tr><tr><td class="mono">RP-003</td><td>긴급 생계비 C<div class="note mono">GB2BEC…W5HW</div></td><td class="amt">62.40</td><td class="mono">2026-12-14 08:48</td><td><span class="pill returned">반환 완료</span></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/72001453b2ca4833051b9ddc4c6ee9e60be6a9f837d0fbfcd9fc74fd98289f52">지급</a></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/tx/789d0acd361d0781a8c76218bda624de552b4862d31f4b9c9dab436f5ea862c5">반환</a></td><td><a class="mono" href="https://stellar.expert/explorer/testnet/claimable_balance/00000000066bc78065fce1cb4229409b84ed49276a98a2aadad5df7c7539a74ae5adc958">잔액</a></td></tr></tbody></table>
+<div class="foot">
+<p><strong>어떻게 확인하나</strong> — 각 링크는 스텔라 테스트넷 탐색기로 열립니다. 지급 트랜잭션에 그 사람의
+잔액이 만들어졌고, 그 잔액의 수령 조건은 <code>기한 전 = 본인</code>, <code>기한 후 = 지급기관</code> 두 개뿐입니다.
+기한이 지나면 지급기관이 회수하는 트랜잭션이 새로 생기고, 그 전에는 어떤 계정으로도 찾을 수 없습니다.</p>
+<p><strong>왜 반환이 자동인가</strong> — 회수는 별도 프로그램이 아니라 원장의 조건입니다. 서버가 꺼져 있어도
+기한이 지나면 본인은 못 찾고 지급기관만 찾을 수 있습니다.</p>
+<p>이 파일은 <code>state/state.json</code>과 공개 원장 조회만으로 만들어졌습니다. 명단 원본과 지갑 비밀키는 여기에 없습니다.</p>
+</div></div></body></html>
