@@ -2,7 +2,7 @@
 
 **Hackathon:** Stellar Hacks: Full Orbit (submission period 2026-12-14 → 2026-12-29, DoraHacks clock)
 **Track:** no required theme; native XLM payments, claimable balances, agent-adjacent tooling
-**Repo:** `return-post` (local commit, to be pushed to a public GitHub repo — see "남은 일")
+**Repo:** `https://github.com/LionWooo/return-post` (public)
 **Live evidence:** `evidence/onchain.json` + the transaction links in the README
 **Demo video:** optional under the rules; a 2-minute script is in `docs/DEMO.md`
 
@@ -84,18 +84,12 @@ balances with `ABS(before)` / `NOT` predicates · no database, no server require
 
 ---
 
-## 남은 일 (재현님 단계 — 대행하지 않았습니다)
+## 남은 일 (제출자 단계 — 대행하지 않았습니다)
 
-1. **GitHub 공개 저장소 만들기·푸시** — `github (@LionWooo)`가 `needs_reauth` 상태라
-   원격 푸시를 하지 않았습니다. 재인증 후:
+1. ~~GitHub 공개 저장소 만들기·푸시~~ — 완료: `https://github.com/LionWooo/return-post`
 
-   ```bash
-   cd work/contest/hackathon-10/return-post
-   gh repo create return-post --public --source=. --push
-   ```
-
-2. **DoraHacks 등록·제출** — 2026-12-14 01:00(KST)부터 제출이 열립니다. 로그인 후
-   "Submit Build"에서 위 설명을 붙이고 저장소 URL을 넣습니다.
+2. **DoraHacks 등록·제출** — 로그인 후 "Submit Build"에서 위 설명을 붙이고 저장소 URL을
+   넣습니다. 마감 2026-12-30 05:00 KST.
 3. **(선택) 2분 영상** — 규정상 선택 사항입니다. `docs/DEMO.md` 대본대로 녹음하면
    됩니다(본인 목소리 권장).
 4. 수상 시 Didit 신원확인(정부 발급 신분증 + 셀피)과 XLM 수령 주소 필요.
